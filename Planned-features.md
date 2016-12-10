@@ -1,4 +1,4 @@
 - Notification publishing
-- Drawing board
-- Multimedia player
-- Act as a GUI Shell (instead of `explorer` in Windows / similar applications in other OSes)
+- Drawing board ( [AlphaBoard](https://github.com/losfair/AlphaBoard) )
+- Multimedia player (for local media & streaming)
+- Act as a GUI Shell (instead of `explorer` in Windows / similar shells in other OSes)
