@@ -1,0 +1,4 @@
+- Notification publishing
+- Drawing board
+- Multimedia player
+- Act as a GUI Shell (instead of `explorer` in Windows / similar applications in other OSes)
