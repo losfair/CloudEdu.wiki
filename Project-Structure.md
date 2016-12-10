@@ -1,6 +1,6 @@
 - Frontend
 
-`Electron` is used for frontend.
+`Electron` is used for frontend for better cross-platform support.
 
 - Client service
 
